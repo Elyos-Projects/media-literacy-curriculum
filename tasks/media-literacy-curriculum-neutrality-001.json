@@ -1,0 +1,37 @@
+{
+  "id": "media-literacy-curriculum-neutrality-001",
+  "title": "Non-partisan / neutrality policy + example-sourcing charter (rubric + refused-set)",
+  "project": "media-literacy-curriculum",
+  "type": "design-spec",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["civic", "media-literacy", "education", "misinformation", "ethics"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Media-Literacy-Curriculum is an open, evidence-based curriculum that teaches people to spot misinformation and evaluate sources by learning a transferable METHOD (lateral reading, source investigation, evidence evaluation, prebunking) - never by ranking outlets or adjudicating live claims. A media-literacy curriculum that could be read as partisan teaches the opposite of what it claims, so non-partisanship is the project's top risk and the neutrality policy layer is a hard product requirement built FIRST - a reviewed rubric and an automated lint enforced in CI, not a disclaimer. This is the cold-start task that specifies that layer before any lesson is written. No pilot cohort, domain expert, multi-perspective neutrality panel, or licensed attorney (for the legal carve-out) is yet secured.",
+  "objective": "Write the authoritative non-partisan / neutrality policy and example-sourcing charter that every lesson must satisfy and be tested against: the concrete refused-use set, the example-sourcing policy (prefer non-political / cross-spectrum-balanced examples with a recency cool-off), the 'teach method, not verdicts' principle, the dual-use rule, the neutrality rubric the multi-perspective panel applies, the redirect-to-method behavior, and the 'informational, not legal advice' gate for the HIGH-tier legal carve-out.",
+  "acceptanceCriteria": [
+    "Enumerates the refused set in concrete, testable terms: partisan/advocacy framing for any side; outlet/journalist/platform ranking, trust-scores, or allow/block-lists; live-claim verdicts ('is X true?'); misinformation-production how-tos (dual-use); learner political-belief profiling; and for-profit lead-gen",
+    "Defines the example-sourcing policy: prefer non-political examples (scams, marketing claims, health myths, viral hoaxes, manipulated nature/celebrity images, historical public-domain propaganda); where a political example is pedagogically necessary, require cross-spectrum balance and a recency cool-off (no current-election-cycle live claims)",
+    "States the 'teach a transferable method, not verdicts or rankings' principle and the dual-use rule (manipulation techniques taught at recognition/prebunking level only, never as a production playbook)",
+    "Defines the neutrality rubric the multi-perspective panel applies per lesson, version-scoped sign-off, reviewer recusal, and the disagreement rule (a substantive non-neutrality flag blocks ship until resolved)",
+    "Defines the redirect-to-method behavior (a flagged verdict/ranking is rewritten as a lateral-reading exercise) and the inputs to the automated neutrality lint (loaded language, named partisan entities, single-spectrum example clusters, ranking and live-verdict phrasing)",
+    "Mandates the persistent 'informational, not legal advice' labeling and the licensed-attorney sign-off gate for any legal-claim (HIGH-tier) lesson, including the descope-if-no-attorney rule",
+    "Reviewed and signed off by the multi-perspective neutrality panel (recorded in the reviewers ledger)"
+  ],
+  "resources": [
+    "planning/projects/media-literacy-curriculum/PLAN.md",
+    "CLAUDE.md",
+    "docs/good-deed-definition.md",
+    "packages/schema/src/schemas.ts",
+    "planning/ROADMAP.md",
+    "planning/projects/public-official-guide/PLAN.md"
+  ],
+  "output": "A reviewed neutrality policy + example-sourcing charter document defining the refused-use set, example-sourcing policy, teach-method-not-verdicts and dual-use principles, the neutrality rubric and panel process, the redirect-to-method behavior and lint inputs, and the legal-carve-out review/labeling gates - the contract that the lesson schema (media-literacy-curriculum-schema-003), the pipeline/neutrality lint (media-literacy-curriculum-pipeline-004), and every lesson must implement and be verified against.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}
