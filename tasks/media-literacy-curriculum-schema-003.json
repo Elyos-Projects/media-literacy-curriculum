@@ -1,0 +1,33 @@
+{
+  "id": "media-literacy-curriculum-schema-003",
+  "title": "Lesson content schema + YAML front matter (sources/provenance/license, neutrality class, risk tier, sign-offs)",
+  "project": "media-literacy-curriculum",
+  "type": "design-spec",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["media-literacy", "education", "tooling", "schema"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "Every lesson in the curriculum must carry structured metadata that makes quality properties machine-checkable: provenance and license for every source and example, the neutrality classification of each example, the risk tier of the lesson, and the required sign-offs for that tier. This schema and YAML front-matter spec is the contract that the build pipeline (task 004) enforces and that every lesson (tasks 005 onward) must satisfy. It must be defined after the neutrality policy (001) so the neutrality-class enum reflects the policy's example categories.",
+  "objective": "Define and merge a lesson content schema (JSON Schema or equivalent) and the corresponding YAML front-matter format that every lesson source file must carry. The schema must be expressive enough for the pipeline's CI gates to enforce license/provenance, neutrality class, risk tier, and sign-off requirements without manual inspection.",
+  "acceptanceCriteria": [
+    "Schema specifies required lesson fields: id, title, learningObjectives[], skillNodes[] (mapping to framework taxonomy), activity, assessmentItems[], sources[] (each with citation, provenance, license, retrievedAt), examples[] (each with neutralityClass enum: non-political | cross-spectrum-balanced | other, plus provenance/license), readingLevel, riskTier (medium default; high for legal claims), reviewSignoffs[] (domain, neutrality-panel, accessibility, attorney for high-tier), lastVerified, validUntil",
+    "YAML front-matter format is specified and documented so lesson authors can fill it without tooling",
+    "Schema is published as a versioned JSON Schema file in the repository under a MIT license",
+    "A lesson file with a missing required field, an invalid neutralityClass value, or an unverified source fails JSON Schema validation",
+    "A lesson tagged riskTier: high cannot reach 'delivered' status without a recorded attorney sign-off field — enforced by schema validation or a pipeline rule documented alongside the schema",
+    "PR passes CI (build, lint, schema self-validation) and is reviewed and merged by the Maintainer"
+  ],
+  "resources": [
+    "PLAN.md",
+    "tasks/media-literacy-curriculum-neutrality-001.json",
+    "CLAUDE.md"
+  ],
+  "output": "A merged PR containing the lesson JSON Schema file, the YAML front-matter specification, documentation of the neutralityClass enum and the per-riskTier required sign-offs, and a README section explaining how to fill the front matter — the contract that the build pipeline (004) and every lesson (005+) must satisfy.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

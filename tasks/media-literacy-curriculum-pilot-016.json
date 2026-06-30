@@ -1,0 +1,33 @@
+{
+  "id": "media-literacy-curriculum-pilot-016",
+  "title": "Secure pilot cohort/steward + independent neutrality audit + sign-offs of shipped content",
+  "project": "media-literacy-curriculum",
+  "type": "research",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["media-literacy", "education", "civic", "outreach", "research"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "The curriculum is not 'shipped' until a real cohort of learners completes it and demonstrates a measurable, retained skill gain. This task covers securing the pilot partner and performing the independent neutrality audit that gates M4. No cohort, steward, or pilot partner is yet secured. The dated partner plan (3 partners in conversation by 2026-08-31; domain expert/attorney by 2026-10-31; cohort by 2026-12-31) and the pivot/mothball rule (if no cohort by 2027-03-31, release to OER or mothball) apply. Completing this task flips verifiedNeed to true for the efficacy measurement task (017).",
+  "objective": "Secure a real pilot cohort and steward (a school, public-library system, adult-ed/ESOL program, or non-partisan media-literacy NGO), conduct an independent neutrality audit by the multi-perspective panel on all shipped content, and confirm all required sign-offs (domain-expert, neutrality-panel, attorney for any legal content) are recorded. Produce a pilot readiness document recording the cohort, the steward, the audit outcome, and the partner plan dates.",
+  "acceptanceCriteria": [
+    "A real pilot cohort is secured (school, library, adult-ed program, or NGO): steward named, learner count estimated, delivery timeline agreed; verifiedNeed flips to true on this and dependent tasks",
+    "Independent neutrality audit conducted by the multi-perspective panel on all shipped lesson content; audit outcome and any findings recorded; all findings resolved or formally accepted with rationale",
+    "All required sign-offs confirmed on record: domain-expert sign-off on all lessons, neutrality-panel sign-off on all lessons, attorney sign-off on any legal-carve-out content (or formal descope record if no attorney was secured)",
+    "Pilot readiness document produced recording: the partner, the steward, the cohort description, the delivery timeline, the neutrality audit outcome, and the sign-off ledger status",
+    "Partner-acquisition plan dates met or a documented rationale for deviation; pivot/mothball decision rule documented if the 2027-03-31 date is at risk"
+  ],
+  "resources": [
+    "PLAN.md",
+    "tasks/media-literacy-curriculum-facilitator-013.json",
+    "tasks/media-literacy-curriculum-a11y-014.json",
+    "CLAUDE.md"
+  ],
+  "output": "A pilot readiness document recording the secured cohort, steward, delivery timeline, independent neutrality audit results, and full sign-off ledger status — the gate that allows M4 efficacy measurement (task 017) to begin.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

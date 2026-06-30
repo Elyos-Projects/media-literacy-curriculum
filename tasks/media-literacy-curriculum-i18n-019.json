@@ -1,0 +1,33 @@
+{
+  "id": "media-literacy-curriculum-i18n-019",
+  "title": "Full community translations of the core module",
+  "project": "media-literacy-curriculum",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["media-literacy", "education", "i18n", "translation", "accessibility"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "translation",
+  "tokenEstimate": "large",
+  "status": "open",
+  "context": "After the core module is stable and the i18n infrastructure (task 015) is in place, community translators can localize the curriculum to additional languages and cultural contexts. Each translation requires a per-language neutrality re-check (examples must be neutral within the target cultural context) and a license re-check for any new examples introduced. This is a backlog item for after M4 delivery. The expansion process defined in task 018 governs how translations are added.",
+  "objective": "Produce community translations of the core module (lessons 007, 008, 009 at minimum) into additional languages using the i18n infrastructure (task 015). Each translation must substitute culturally-appropriate, neutrality-reviewed, license-verified examples for the original examples; must pass a per-language neutrality re-check by reviewers with cultural context; and must be published under CC-BY-4.0.",
+  "acceptanceCriteria": [
+    "Each translation is produced using the i18n string-extraction infrastructure (task 015) and the culturally-adaptable example framework — no forks of the lesson source",
+    "Each localized version substitutes culturally-appropriate examples that have been verified as neutral within the target cultural context by reviewers with that cultural knowledge",
+    "All substituted examples carry verified open/PD/CC licenses with provenance entries; the license/provenance CI gate passes for each localized lesson",
+    "A per-language neutrality re-check is performed and recorded in the reviewers ledger before the translation is considered complete",
+    "Each translation is published under CC-BY-4.0 with attribution to original contributors and translators"
+  ],
+  "resources": [
+    "PLAN.md",
+    "tasks/media-literacy-curriculum-i18n-015.json",
+    "tasks/media-literacy-curriculum-ops-018.json",
+    "CLAUDE.md"
+  ],
+  "output": "Translated versions of the core module lessons in one or more additional languages, produced via the i18n infrastructure, with per-language neutrality re-check, license-verified examples with provenance, and published under CC-BY-4.0.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "media-literacy-curriculum-sample-005",
+  "title": "One sample lesson end-to-end through every gate (proves the pipeline)",
+  "project": "media-literacy-curriculum",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["media-literacy", "education", "misinformation"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "Before any real lesson is authored, one sample lesson must pass every CI gate end-to-end to prove the pipeline (004) works correctly and that the lesson schema (003) is expressive enough. This sample is the integration test for M0 and becomes the reference implementation that lesson authors follow. It must carry neutrality-panel and domain-expert sign-offs (or be deferred as a draft pending those reviews) and demonstrate the 'informational, not legal advice' banner plumbing even though the sample itself is non-legal.",
+  "objective": "Write one complete, non-legal sample lesson that passes all CI gates: neutrality lint, license/provenance, citation-coverage, readability (target band), and WCAG structural accessibility checks. The lesson must demonstrate the redirect-to-method pattern and the 'informational, not legal advice' banner plumbing, use only non-political or cross-spectrum-balanced examples with verified open/PD/CC provenance, and carry neutrality-panel and domain-expert sign-offs.",
+  "acceptanceCriteria": [
+    "One complete lesson (topic TBD by Maintainer and domain expert to best illustrate the method) passes every CI gate in the pipeline (neutrality lint, license/provenance, citation-coverage, readability, accessibility) and produces all three export formats (HTML, PDF, EPUB)",
+    "All examples are non-political or cross-spectrum-balanced; every source and example carries a verified open/PD/CC license and a complete provenance entry",
+    "Lesson demonstrates the redirect-to-method pattern (at least one exercise where a potential verdict is rewritten as a lateral-reading task)",
+    "The 'informational, not legal advice' banner plumbing is present in the lesson template even though the sample content makes no legal claims",
+    "Neutrality-panel sign-off and domain-expert sign-off are recorded in the reviewers ledger before the lesson is considered complete (may remain in draft until sign-offs are secured)"
+  ],
+  "resources": [
+    "PLAN.md",
+    "tasks/media-literacy-curriculum-neutrality-001.json",
+    "tasks/media-literacy-curriculum-framework-002.json",
+    "tasks/media-literacy-curriculum-schema-003.json",
+    "tasks/media-literacy-curriculum-pipeline-004.json",
+    "CLAUDE.md"
+  ],
+  "output": "A complete, reviewed, pipeline-passing sample lesson in the repository (Markdown source with YAML front matter) that demonstrates every schema field, every CI gate passing, and both the redirect-to-method pattern and the legal-banner plumbing — the reference implementation for all subsequent lesson authors.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

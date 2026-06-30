@@ -1,0 +1,33 @@
+{
+  "id": "media-literacy-curriculum-legal-023",
+  "title": "Additional jurisdiction(s) for the legal carve-out",
+  "project": "media-literacy-curriculum",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["media-literacy", "education", "legal", "civic", "i18n"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "large",
+  "status": "open",
+  "context": "The initial legal-carve-out lessons (task 012) cover one jurisdiction, attorney-gated. If the curriculum expands to additional countries or regions where learners need jurisdiction-specific legal context, the same HIGH-tier process applies: a licensed attorney for each new jurisdiction must review content specific to that jurisdiction. This backlog task is for expanding the legal content to additional jurisdictions after the initial carve-out (012) is completed and after an attorney for the new jurisdiction is secured. No attorney for any additional jurisdiction is yet secured.",
+  "objective": "If and only if a licensed attorney for an additional jurisdiction is secured: produce legal-carve-out lesson content specific to that jurisdiction (defamation/libel, copyright in remixing/fact-checking, deepfake legality, or other relevant legal topics). Each additional jurisdiction follows the same process as task 012: primary-law sourcing, 'informational, not legal advice' framing, attorney sign-off, and explicit jurisdiction labeling.",
+  "acceptanceCriteria": [
+    "DESCOPE RULE: if no licensed attorney is secured for the target jurisdiction, no legal content for that jurisdiction is authored or shipped; the process is formally documented as descoped",
+    "Each legal claim is sourced to primary law (statute, regulation, or case law) for the stated jurisdiction; no claim implies applicability to other jurisdictions",
+    "Every lesson carries a persistent 'informational, not legal advice — consult a qualified attorney in your jurisdiction' banner",
+    "Licensed-attorney sign-off recorded in the reviewers ledger, version- and jurisdiction-scoped, before any lesson ships",
+    "Passes all CI gates including the risk-gate check (attorney sign-off field present); neutrality-panel and domain-expert sign-offs recorded"
+  ],
+  "resources": [
+    "PLAN.md",
+    "tasks/media-literacy-curriculum-legal-012.json",
+    "tasks/media-literacy-curriculum-ops-018.json",
+    "CLAUDE.md"
+  ],
+  "output": "If attorney secured: additional jurisdiction-specific legal-carve-out lessons (Markdown + YAML front matter) with primary-law sourcing, 'informational, not legal advice' framing, attorney sign-off, and published under CC-BY-4.0. If no attorney secured: formal descope record.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

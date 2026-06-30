@@ -1,0 +1,33 @@
+{
+  "id": "media-literacy-curriculum-i18n-015",
+  "title": "i18n string extraction + culturally-adaptable example framework + one localization demo",
+  "project": "media-literacy-curriculum",
+  "type": "code",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["media-literacy", "education", "i18n", "accessibility", "tooling"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Translation-readiness is a core goal: examples and cultural references are the least portable parts of a curriculum, but the teaching method is universal. Localization should be a data change (swap region-specific examples, translate strings) not a fork. This task builds the i18n extraction infrastructure so strings can be translated without touching the lesson structure, and implements a culturally-adaptable example framework so translators can replace examples for their context. A single end-to-end localization demonstration is required to prove the path. This task depends on the accessibility pass (014).",
+  "objective": "Externalize all learner-facing strings in the core lessons so they are translatable without forking lesson structure; build a culturally-adaptable example framework that lets a translator swap region-specific examples independently of the lesson text; demonstrate one localization end-to-end (language and locale TBD by Maintainer), including a neutrality re-check and a license re-check for any localized examples.",
+  "acceptanceCriteria": [
+    "All learner-facing strings in the core lessons are externalized into i18n resource files; a lesson's structure and logic are separate from its strings",
+    "A culturally-adaptable example framework exists: example slots in lessons are parameterized so a translator can substitute region-specific examples without editing lesson prose",
+    "One localization is demonstrated end-to-end: strings translated, examples adapted for the target locale, neutrality re-check performed on the localized examples (they must pass the neutrality rubric for the target cultural context), and license re-checked for any new examples introduced",
+    "The i18n pipeline is integrated with the build pipeline (004); CI verifies that all string keys are accounted for in the demo localization",
+    "PR passes CI; Maintainer and domain-expert sign-off recorded"
+  ],
+  "resources": [
+    "PLAN.md",
+    "tasks/media-literacy-curriculum-a11y-014.json",
+    "tasks/media-literacy-curriculum-pipeline-004.json",
+    "CLAUDE.md"
+  ],
+  "output": "A merged PR adding i18n string extraction tooling, the culturally-adaptable example framework, and one demonstrated end-to-end localization (translated strings + localized examples with neutrality and license re-check), integrated with CI.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "media-literacy-curriculum-trainer-021",
+  "title": "Train-the-trainer / facilitator workshop kit",
+  "project": "media-literacy-curriculum",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["media-literacy", "education", "pedagogy", "civic"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "As the curriculum scales beyond the initial pilot cohort, educators and community facilitators need more than the lesson-level facilitator guides (task 013): they need training on the pedagogy itself, on how to maintain non-partisanship under pressure from learners, and on how to adapt the curriculum for their local context. A train-the-trainer / workshop kit enables scale without requiring a central Elyos team to deliver every session. This is a backlog item for after pilot delivery.",
+  "objective": "Produce a complete train-the-trainer / facilitator workshop kit that prepares a new educator or community facilitator to deliver the core module effectively and non-partisanly. The kit must cover the evidence base (why lateral reading works), the pedagogy (how to run the activities), the neutrality principles (how to handle politicized moments), and the adaptation guidance (how to localize examples for the local context). The kit must itself pass neutrality-panel review.",
+  "acceptanceCriteria": [
+    "Covers the evidence base behind the curriculum's methods (lateral reading, prebunking) at a level accessible to a non-researcher educator",
+    "Provides workshop activities and facilitation scripts for training a new facilitator to deliver lessons 007, 008, 009 (the core module)",
+    "Explicitly trains facilitators on maintaining non-partisanship: how to handle a learner raising a current political claim, the redirect-to-method approach, and the dual-use principle",
+    "Provides adaptation guidance: how to substitute region-appropriate examples without violating the neutrality and license requirements",
+    "The workshop kit itself passes neutrality-panel review and domain-expert review; sign-offs recorded in the reviewers ledger"
+  ],
+  "resources": [
+    "PLAN.md",
+    "tasks/media-literacy-curriculum-facilitator-013.json",
+    "tasks/media-literacy-curriculum-framework-002.json",
+    "CLAUDE.md"
+  ],
+  "output": "A reviewed, panel-signed train-the-trainer workshop kit (materials, facilitation scripts, and adaptation guidance) published under CC-BY-4.0, enabling any educator or community facilitator to learn to deliver the core module non-partisanly.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

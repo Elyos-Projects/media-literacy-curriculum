@@ -277,6 +277,43 @@ process.
 
 ---
 
+## Generated task index
+
+The following `tasks/*.json` files were generated from this backlog on 2026-06-29 by the Elyos
+task-decomposition agent. All 24 files are schema-valid (validated against `packages/schema`).
+Seed task (001) was pre-existing; tasks 002–024 were generated.
+
+| File | Title | Type | Priority | Risk | Deliverable |
+|---|---|---|---|---|---|
+| [media-literacy-curriculum-neutrality-001.json](tasks/media-literacy-curriculum-neutrality-001.json) | Non-partisan / neutrality policy + example-sourcing charter | design-spec | high | medium | document |
+| [media-literacy-curriculum-framework-002.json](tasks/media-literacy-curriculum-framework-002.json) | Evidence-based pedagogical framework + skills taxonomy | research | high | medium | document |
+| [media-literacy-curriculum-schema-003.json](tasks/media-literacy-curriculum-schema-003.json) | Lesson content schema + YAML front matter | design-spec | high | low | pr |
+| [media-literacy-curriculum-pipeline-004.json](tasks/media-literacy-curriculum-pipeline-004.json) | Authoring/build pipeline + CI gates | code | high | medium | pr |
+| [media-literacy-curriculum-sample-005.json](tasks/media-literacy-curriculum-sample-005.json) | One sample lesson end-to-end through every gate | writing | high | medium | document |
+| [media-literacy-curriculum-assessment-006.json](tasks/media-literacy-curriculum-assessment-006.json) | Task-based pre/post (+ delayed) source-evaluation assessment instrument | design-spec | high | medium | document |
+| [media-literacy-curriculum-lesson-007.json](tasks/media-literacy-curriculum-lesson-007.json) | Lesson: lateral reading & investigating the source | writing | high | medium | document |
+| [media-literacy-curriculum-lesson-008.json](tasks/media-literacy-curriculum-lesson-008.json) | Lesson: evaluating sources & types of evidence | writing | high | medium | document |
+| [media-literacy-curriculum-lesson-009.json](tasks/media-literacy-curriculum-lesson-009.json) | Lesson: logical fallacies & emotional/persuasion techniques (prebunking) | writing | high | medium | document |
+| [media-literacy-curriculum-lesson-010.json](tasks/media-literacy-curriculum-lesson-010.json) | Lesson: image/video verification & AI-generated/synthetic-media awareness | writing | medium | medium | document |
+| [media-literacy-curriculum-lesson-011.json](tasks/media-literacy-curriculum-lesson-011.json) | Lesson: statistics & data literacy (misleading charts/numbers) | writing | medium | medium | document |
+| [media-literacy-curriculum-legal-012.json](tasks/media-literacy-curriculum-legal-012.json) | Legal-topics carve-out lessons (defamation/copyright-in-remix/deepfake legality) | writing | medium | high | document |
+| [media-literacy-curriculum-facilitator-013.json](tasks/media-literacy-curriculum-facilitator-013.json) | Facilitator/teacher guides, answer keys, neutral-classroom discussion norms | writing | medium | medium | document |
+| [media-literacy-curriculum-a11y-014.json](tasks/media-literacy-curriculum-a11y-014.json) | Accessibility pass (WCAG 2.2 AA) + plain-language & dyslexia-friendly variants + multi-format export | code | medium | medium | pr |
+| [media-literacy-curriculum-i18n-015.json](tasks/media-literacy-curriculum-i18n-015.json) | i18n string extraction + culturally-adaptable example framework + one localization demo | code | medium | medium | pr |
+| [media-literacy-curriculum-pilot-016.json](tasks/media-literacy-curriculum-pilot-016.json) | Secure pilot cohort/steward + independent neutrality audit + sign-offs | research | medium | medium | document |
+| [media-literacy-curriculum-efficacy-017.json](tasks/media-literacy-curriculum-efficacy-017.json) | Pilot delivery + pre/post (+ delayed) efficacy measurement | data | medium | medium | dataset |
+| [media-literacy-curriculum-ops-018.json](tasks/media-literacy-curriculum-ops-018.json) | Maintenance rotation + outcomes dashboard + example review cadence + expansion process | maintenance | low | medium | document |
+| [media-literacy-curriculum-i18n-019.json](tasks/media-literacy-curriculum-i18n-019.json) | Full community translations of the core module | writing | low | medium | translation |
+| [media-literacy-curriculum-lms-020.json](tasks/media-literacy-curriculum-lms-020.json) | LMS packaging (Common Cartridge / SCORM) export | code | low | low | pr |
+| [media-literacy-curriculum-trainer-021.json](tasks/media-literacy-curriculum-trainer-021.json) | Train-the-trainer / facilitator workshop kit | writing | low | medium | document |
+| [media-literacy-curriculum-microcred-022.json](tasks/media-literacy-curriculum-microcred-022.json) | Optional learner micro-credential / certificate of completion | design-spec | low | low | document |
+| [media-literacy-curriculum-legal-023.json](tasks/media-literacy-curriculum-legal-023.json) | Additional jurisdiction(s) for the legal carve-out | writing | low | high | document |
+| [media-literacy-curriculum-adult-024.json](tasks/media-literacy-curriculum-adult-024.json) | Adult/ESOL low-literacy adaptation of the core module | writing | low | medium | document |
+
+Fan-out dimensions: none (one JSON per backlog row; no explicit fan-out dimensions enumerated in TASKS.md).
+
+---
+
 ## Example task JSON
 
 Complete, schema-valid Task JSON for the first M0 task

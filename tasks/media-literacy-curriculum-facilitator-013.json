@@ -1,0 +1,34 @@
+{
+  "id": "media-literacy-curriculum-facilitator-013",
+  "title": "Facilitator/teacher guides, answer keys, neutral-classroom discussion norms",
+  "project": "media-literacy-curriculum",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["media-literacy", "education", "pedagogy", "civic"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Educators and librarians running this curriculum need practical guidance on timing, facilitation, answer keys, and — critically — how to handle politically charged learner questions or responses without taking a political side themselves. The facilitator guides must be neutral (the guide itself is subject to the same neutrality rubric as lesson content), must help facilitators preserve the 'teach method, not verdicts' principle in live discussion, and must depend on the foundational M1 lessons (007, 008, 009) being drafted first.",
+  "objective": "Write a complete set of facilitator/teacher guides for the foundational M1 lessons (007, 008, 009) and the M2 breadth lessons. Each guide must include: lesson goals and timing, answer keys and worked-example solutions, discussion-norm guidance for running the lesson non-partisanly (how to handle a learner's politicized question or example without taking a side), and a redirect-to-method prompt library. The guides must themselves pass neutrality-panel review.",
+  "acceptanceCriteria": [
+    "Provides answer keys and timing guidance for each lesson in the M1 core module (007, 008, 009) and the M2 breadth lessons (010, 011)",
+    "Includes explicit discussion-norm guidance: how a facilitator handles a learner raising a current political claim or a partisan example without the facilitator appearing to take a side — the redirect-to-method approach applied in live discussion",
+    "Includes a redirect-to-method prompt library (ready-to-use facilitator phrases that turn a verdict-seeking question into a lateral-reading or source-evaluation exercise)",
+    "The facilitator guides are themselves neutral: they do not favor any political position, media outlet, or ideology; they pass neutrality-panel review",
+    "Neutrality-panel sign-off and domain-expert sign-off recorded in the reviewers ledger"
+  ],
+  "resources": [
+    "PLAN.md",
+    "tasks/media-literacy-curriculum-lesson-007.json",
+    "tasks/media-literacy-curriculum-lesson-008.json",
+    "tasks/media-literacy-curriculum-lesson-009.json",
+    "CLAUDE.md"
+  ],
+  "output": "A reviewed, panel-signed set of facilitator/teacher guides for the M1 and M2 lessons: answer keys, lesson timing, discussion-norm guidance for maintaining non-partisanship in live facilitation, and a redirect-to-method prompt library — published as a document under CC-BY-4.0.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

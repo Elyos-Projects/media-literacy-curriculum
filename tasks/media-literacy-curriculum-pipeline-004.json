@@ -1,0 +1,33 @@
+{
+  "id": "media-literacy-curriculum-pipeline-004",
+  "title": "Authoring/build pipeline + CI gates (neutrality lint, license/provenance, citation-coverage, readability, accessibility, risk-gate)",
+  "project": "media-literacy-curriculum",
+  "type": "code",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["media-literacy", "education", "tooling", "ci", "automation"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "large",
+  "status": "open",
+  "context": "The curriculum's quality guarantees — non-partisanship, license-clean examples, citation coverage, readability, accessibility — must be enforced by the build system, not by manual checklist. This pipeline implements all six CI gates defined in the neutrality policy (001) and the lesson schema (003), and produces the multi-format output (HTML, print PDF, EPUB) from a single lesson source. It is the largest technical task in M0 and gates all lesson authoring.",
+  "objective": "Build and merge the authoring/build pipeline and its CI gate suite: the neutrality lint (advisory-first, routes high-severity flags to the panel), the license/provenance check (open/PD/CC only; NC = reference-only, build failure), the citation-coverage check (every factual/legal claim must have a source), the readability check (target reading-level band), the accessibility check (alt text, heading order, contrast — WCAG 2.2 AA structural), and the risk-gate check (high-tier lesson blocked without attorney sign-off). Exporters must produce HTML, print-ready PDF, and EPUB from one source with i18n strings extractable.",
+  "acceptanceCriteria": [
+    "CI fails on: any source or example without a verified open/PD/CC license (NC = reference-only treated as non-open); any factual or legal claim or taught method without a citation; an unresolved high-severity neutrality-lint flag; a lesson below its target readability band; missing alt text, broken heading order, or contrast failures (WCAG structural checks); a riskTier:high lesson lacking a recorded attorney sign-off",
+    "Neutrality lint is advisory-first: findings are flagged and routed to the neutrality panel; an unresolved high-severity flag fails CI; the panel can override a false-positive with a recorded rationale; the lint cannot pass content the panel has not cleared",
+    "Exporters produce HTML, print-ready PDF, and EPUB from a single lesson source; i18n strings are extractable from source without forking the lesson",
+    "Pipeline is implemented in TypeScript/ESM under pnpm; all tools have MIT license; pnpm build, pnpm test, and pnpm lint pass on the merged PR",
+    "A CI run on the sample lesson (task 005 output) passes all gates and produces all three export formats"
+  ],
+  "resources": [
+    "PLAN.md",
+    "tasks/media-literacy-curriculum-neutrality-001.json",
+    "tasks/media-literacy-curriculum-schema-003.json",
+    "CLAUDE.md"
+  ],
+  "output": "A merged PR containing the full authoring/build pipeline: the TypeScript/ESM neutrality-lint tool, the license/provenance checker, the citation-coverage checker, the readability checker, the WCAG-structural accessibility checker, the risk-gate checker, and the HTML/PDF/EPUB exporters — with CI configuration wiring all six gates and an end-to-end test against the sample lesson.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

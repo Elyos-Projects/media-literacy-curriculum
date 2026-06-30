@@ -1,0 +1,32 @@
+{
+  "id": "media-literacy-curriculum-ops-018",
+  "title": "Maintenance rotation + outcomes dashboard + example review cadence (staleness) + expansion process",
+  "project": "media-literacy-curriculum",
+  "type": "maintenance",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["media-literacy", "education", "operations", "sustainability"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Media-literacy examples date quickly: platforms change, viral hoaxes evolve, and any political references can age out within a news cycle. After pilot delivery, a named maintenance rotation must own the schema, pipeline, and lint; a steward must own outcome tracking; and a documented example review cadence must drive re-review of stale content. The outcomes dashboard must track skill gain and adoption, not vanity metrics like downloads. This is the final sustainability task (M5) that ensures the curriculum remains neutral, current, and legally safe.",
+  "objective": "Establish and document: (1) a named maintenance rotation with responsibilities for schema, pipeline, and lint; (2) an outcomes dashboard tracking learner skill gain, retention, neutrality-audit status, and adoption — explicitly not downloads/views; (3) an example review cadence driven by lastVerified/validUntil, with a process for attorney re-sign-off on material legal changes; and (4) a reviewed, expert-gated process for translations and a second cohort/jurisdiction.",
+  "acceptanceCriteria": [
+    "A named maintenance rotation is documented with responsibilities: schema/pipeline/lint owner, neutrality-lint owner, steward (outcome tracking); at least one person is named or the recruitment process is documented",
+    "An outcomes dashboard is specified or built tracking: learner skill gain, skill retention, neutrality-audit status, and adoption (number of cohorts and learners); downloads, page views, and lessons-published are explicitly excluded from the scorecard",
+    "An example review cadence is documented: the lastVerified/validUntil fields in lesson schema trigger a re-review alert; stale examples are flagged and re-reviewed; legal-carve-out content requires attorney re-sign-off on any material change in the law",
+    "A documented, reviewed process for community translations covers: neutrality re-check for localized examples, license re-check, domain-expert review, and (for legal content) attorney re-sign-off for the new jurisdiction",
+    "A documented process for adding a second cohort or jurisdiction includes the same gating (domain expert, neutrality panel, attorney if legal content) as the initial pilot"
+  ],
+  "resources": [
+    "PLAN.md",
+    "tasks/media-literacy-curriculum-efficacy-017.json",
+    "CLAUDE.md"
+  ],
+  "output": "A reviewed sustainability document: the maintenance rotation charter, the outcomes dashboard specification (or implementation), the example review cadence process, and the gated expansion process for translations and additional cohorts/jurisdictions — ensuring the curriculum remains neutral, current, and legally safe after the initial pilot.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

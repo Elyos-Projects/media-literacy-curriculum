@@ -1,0 +1,33 @@
+{
+  "id": "media-literacy-curriculum-legal-012",
+  "title": "Legal-topics carve-out lessons (defamation/copyright-in-remix/deepfake legality), jurisdiction-sourced",
+  "project": "media-literacy-curriculum",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["media-literacy", "education", "legal", "civic", "misinformation"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Any lesson that makes claims about what the law is — defamation/libel exposure, copyright when remixing or fact-checking, the legality of deepfakes and synthetic media — is classified HIGH risk and requires licensed-attorney sign-off for the stated jurisdiction, primary-source citation, and persistent 'informational, not legal advice' framing. This task is explicitly gated: if no licensed attorney reviewer is secured, these lessons are DESCOPED, not shipped. No attorney is yet secured. Do not begin content authoring until an attorney is confirmed.",
+  "objective": "If and only if a licensed attorney reviewer is secured for the stated jurisdiction: write a set of lessons on legally adjacent topics relevant to media literacy (defamation/libel exposure when sharing; copyright and fair use when remixing or fact-checking; the legal status of deepfakes and synthetic media). Every legal claim must be sourced to primary law for the stated jurisdiction; lessons must carry persistent 'informational, not legal advice — consult a qualified attorney in your jurisdiction' framing; licensed-attorney sign-off must be recorded before any lesson ships.",
+  "acceptanceCriteria": [
+    "DESCOPE RULE: if no licensed attorney reviewer is secured for the stated jurisdiction, this task is formally descoped and no legal-claim content is shipped; the rest of the curriculum proceeds without it",
+    "Each legal claim is sourced to primary law (statute, regulation, or case law) for a stated jurisdiction; no claim implies universal or multi-jurisdiction applicability",
+    "Every lesson carries a persistent, prominent 'informational, not legal advice — consult a qualified attorney in your jurisdiction' banner that cannot be stripped by exporters",
+    "Licensed-attorney sign-off is recorded in the reviewers ledger, version- and jurisdiction-scoped, before any lesson in this set ships",
+    "Passes all CI gates: neutrality lint (panel sign-off), license/provenance, citation-coverage (every legal claim to primary law), readability (target band), accessibility, and the risk-gate check (attorney sign-off field present)"
+  ],
+  "resources": [
+    "PLAN.md",
+    "tasks/media-literacy-curriculum-sample-005.json",
+    "tasks/media-literacy-curriculum-pipeline-004.json",
+    "CLAUDE.md"
+  ],
+  "output": "If attorney secured: a set of reviewed, pipeline-passing, attorney-signed-off lessons on legally adjacent media-literacy topics (Markdown + YAML front matter), each sourced to primary law for its stated jurisdiction, carrying the 'informational, not legal advice' banner, and recorded in the reviewers ledger with jurisdiction-scoped attorney sign-off. If no attorney secured: a formal descope record noting the task was not shipped and why.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}
