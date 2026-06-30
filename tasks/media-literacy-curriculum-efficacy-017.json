@@ -1,0 +1,33 @@
+{
+  "id": "media-literacy-curriculum-efficacy-017",
+  "title": "Pilot delivery + pre/post (+ delayed) efficacy measurement (the closed loop)",
+  "project": "media-literacy-curriculum",
+  "type": "data",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["media-literacy", "education", "research", "assessment", "civic"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "dataset",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "This is the deed: a real cohort completes the curriculum and the pre/post (and delayed) assessment shows a measurable, retained skill gain. It is gated on a secured pilot cohort (task 016) and a validated assessment instrument (task 006). No cohort is yet secured; verifiedNeed is false. The assessment data must be collected and aggregated with no learner PII. The outcome must be recorded with the steward. This constitutes the project's Definition of Shipped.",
+  "objective": "Deliver the core module to the secured pilot cohort, administer the pre/post and delayed-post assessment instrument, aggregate results (no learner PII), and produce an efficacy dataset and outcome report. The outcome report must show whether a measurable, retained skill gain occurred and what the neutrality audit status is. Outcome is recorded with the steward.",
+  "acceptanceCriteria": [
+    "The secured pilot cohort completes the core module (lessons 007, 008, 009 at minimum); cohort size and completion rate recorded by the steward",
+    "Pre-test, post-test, and delayed post-test (4-8 weeks) are administered using the validated assessment instrument (task 006); data collected with no learner PII — anonymous aggregates only",
+    "Results show a statistically meaningful, retained skill gain (pre→post sustained in delayed post) on the lateral-reading/source-evaluation rubric; if results are ambiguous or negative, findings are reported honestly and the instrument or delivery is revised",
+    "Neutrality of the delivery is independently verified: any neutrality concerns raised during delivery are recorded and resolved",
+    "Outcome dataset and report are produced in aggregate (no PII), recorded with the steward, and published under CC-BY-4.0 (with steward consent); this outcome constitutes the project's Definition of Shipped"
+  ],
+  "resources": [
+    "PLAN.md",
+    "tasks/media-literacy-curriculum-assessment-006.json",
+    "tasks/media-literacy-curriculum-pilot-016.json",
+    "CLAUDE.md"
+  ],
+  "output": "An anonymized, aggregated efficacy dataset and outcome report: pre/post/delayed-post skill-gain results scored against the rubric, cohort and delivery metadata (no PII), neutrality verification status, and the steward's recorded outcome — the Definition of Shipped for this project.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

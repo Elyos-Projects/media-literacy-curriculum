@@ -1,0 +1,32 @@
+{
+  "id": "media-literacy-curriculum-lms-020",
+  "title": "LMS packaging (Common Cartridge / SCORM) export",
+  "project": "media-literacy-curriculum",
+  "type": "code",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["media-literacy", "education", "tooling", "lms"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Many schools and libraries use Learning Management Systems (LMS) such as Canvas, Moodle, or Blackboard that can import courses via Common Cartridge or SCORM packages. Adding an LMS export path to the build pipeline would make classroom adoption significantly easier without requiring educators to manage raw Markdown or HTML files. This is a backlog item for after the core pipeline and lessons are stable.",
+  "objective": "Add a Common Cartridge and/or SCORM export option to the build pipeline (task 004) so the core module can be packaged for direct import into major LMS platforms. The exporter must produce a valid, spec-compliant package from the existing lesson source without duplicating content. Tooling licensed MIT.",
+  "acceptanceCriteria": [
+    "The pipeline produces a valid IMS Common Cartridge (CC 1.3 or later) or SCORM 2004 package from the lesson source files",
+    "The package imports successfully into at least one major open-source or widely-used LMS (e.g. Moodle) in a test environment",
+    "The exporter is integrated with the existing pipeline (task 004) as an optional export target; existing HTML/PDF/EPUB exports are not affected",
+    "All lesson content in the LMS package retains the CC-BY-4.0 attribution and the 'informational, not legal advice' banner where applicable",
+    "PR passes CI; tooling is licensed MIT; Maintainer review and merge"
+  ],
+  "resources": [
+    "PLAN.md",
+    "tasks/media-literacy-curriculum-pipeline-004.json",
+    "CLAUDE.md"
+  ],
+  "output": "A merged PR adding a Common Cartridge or SCORM export target to the build pipeline, with a valid test package and documentation for LMS import.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

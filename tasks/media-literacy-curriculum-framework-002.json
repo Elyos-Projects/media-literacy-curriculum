@@ -1,0 +1,33 @@
+{
+  "id": "media-literacy-curriculum-framework-002",
+  "title": "Evidence-based pedagogical framework + skills taxonomy (lateral reading/SIFT/COR/prebunking) with cited efficacy basis",
+  "project": "media-literacy-curriculum",
+  "type": "research",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["media-literacy", "education", "research", "pedagogy", "misinformation"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Media-Literacy-Curriculum teaches source-evaluation skills using a transferable method — not verdicts or outlet rankings. The curriculum must be anchored in methods with demonstrated efficacy (lateral reading, SIFT, civic online reasoning, inoculation/prebunking), not merely popular ones. This framework document is the evidence foundation that all lesson content maps back to, and the reason why weaker-but-popular approaches such as CRAAP-style checklists are explicitly not used. No pilot cohort, domain expert, neutrality panel, or attorney is yet secured.",
+  "objective": "Research, synthesize, and document an evidence-based pedagogical framework and skills taxonomy for the curriculum. The framework must be anchored on lateral reading and the SIFT moves, civic online reasoning (COR) task design, and inoculation/prebunking theory; each skill node must record its efficacy evidence with citations; and the document must explicitly state where weaker-but-popular approaches (e.g. CRAAP-style checklists) are not used and why.",
+  "acceptanceCriteria": [
+    "Anchors the curriculum on lateral reading and the SIFT moves, civic online reasoning task design, and inoculation/prebunking; each skill node records its efficacy evidence cited to primary research (described in original words, not copied)",
+    "Explicitly documents where weaker-but-popular approaches (e.g. CRAAP-style checklists) are not used and why, with a cited basis for the comparison",
+    "Produces a skill taxonomy that lessons can map to, covering: source investigation, lateral reading, evidence types, logical fallacies and persuasion techniques, image/video verification, statistics/data literacy",
+    "Every cited research basis carries a license-verified provenance entry (author, source, URL, retrieval date, license/open-access status); NC or proprietary studies are cited as references only, not reproduced",
+    "Domain-expert sign-off recorded in the reviewers ledger before the document is considered complete"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "tasks/media-literacy-curriculum-neutrality-001.json",
+    "CLAUDE.md"
+  ],
+  "output": "A reviewed pedagogical framework and skills taxonomy document establishing the evidence base for the curriculum: the efficacy-cited rationale for lateral reading/SIFT/COR/prebunking, the skill taxonomy that lessons map to, the explicit rejection of CRAAP-style checklists with cited reasons, and provenance entries for every research citation — the foundation that tasks 005-011 and the assessment instrument (006) build on.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

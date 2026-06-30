@@ -1,0 +1,34 @@
+{
+  "id": "media-literacy-curriculum-adult-024",
+  "title": "Adult/ESOL low-literacy adaptation of the core module",
+  "project": "media-literacy-curriculum",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["media-literacy", "education", "accessibility", "adult-education", "civic"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Adult learners in ESOL programs or with low literacy are among those who most need media-literacy skills and most lack access to quality, accessible, non-partisan material. The plain-language variant produced in task 014 is a step, but an ESOL/low-literacy adaptation goes further: simpler vocabulary, shorter sentences, concrete visual supports, and examples chosen for cultural relevance to a new-reader adult audience. This is a backlog item for after pilot delivery, requiring domain-expert review with ESOL/adult-ed expertise.",
+  "objective": "Produce an adaptation of the core module (lessons 007, 008, 009 at minimum) for adult ESOL learners and new-reader adults: simplified vocabulary and sentence structure meeting a lower readability band, concrete visual supports with alt text, examples culturally relevant to adult learners (not youth-centric), and an adapted facilitator guide. The adaptation must pass the same neutrality, license/provenance, and accessibility CI gates as the original lessons.",
+  "acceptanceCriteria": [
+    "Adapted lessons use simplified vocabulary and sentence structure meeting a lower readability band appropriate for ESOL/new-reader adult learners (target band to be specified by domain expert with ESOL expertise)",
+    "Lessons include concrete visual supports (diagrams, step-by-step illustrated examples) with full alt text and accessible formatting",
+    "Examples are chosen for cultural relevance to adult learners and are non-political or cross-spectrum-balanced; every example carries a verified open/PD/CC license with a provenance entry",
+    "An adapted facilitator guide addresses the specific needs of ESOL/adult-ed facilitation (language scaffolding, comprehension checks, cultural sensitivity)",
+    "Passes all CI gates: neutrality lint (panel sign-off), license/provenance, citation-coverage, readability (at the lower target band), and accessibility; domain-expert sign-off (ESOL/adult-ed expertise) recorded"
+  ],
+  "resources": [
+    "PLAN.md",
+    "tasks/media-literacy-curriculum-a11y-014.json",
+    "tasks/media-literacy-curriculum-facilitator-013.json",
+    "tasks/media-literacy-curriculum-framework-002.json",
+    "CLAUDE.md"
+  ],
+  "output": "A reviewed, expert-signed adaptation of the core module for adult ESOL and new-reader learners (Markdown + YAML front matter), with simplified readability, visual supports, culturally-appropriate examples with verified provenance, an adapted facilitator guide, and published under CC-BY-4.0.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "media-literacy-curriculum-lesson-009",
+  "title": "Lesson: logical fallacies & emotional/persuasion techniques (prebunking)",
+  "project": "media-literacy-curriculum",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["media-literacy", "education", "misinformation", "prebunking", "civic"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Inoculation/prebunking — teaching the techniques of manipulation so learners recognize them before exposure — is one of the three pillars of the evidence base (alongside lateral reading and civic online reasoning). This lesson teaches logical fallacies and emotional/persuasion techniques at recognition level only (prebunking/inoculation), strictly enforcing the dual-use rule: the lesson must contain no production playbook for creating misinformation. It is the third foundational lesson of the M1 core module and holds in draft pending expert and neutrality-panel sign-offs.",
+  "objective": "Write a complete, pipeline-passing lesson on recognizing logical fallacies and emotional/persuasion techniques using an inoculation/prebunking approach. The lesson must teach manipulation techniques at recognition level only — explaining how techniques work so learners can spot them — and must contain no production playbook (no guidance on how to construct persuasive misinformation). Ground claims in the prebunking efficacy evidence from the framework; use only non-political or cross-spectrum-balanced examples with verified open/PD/CC provenance.",
+  "acceptanceCriteria": [
+    "Manipulation and persuasion techniques are taught at recognition level only (prebunking/inoculation approach); the lesson contains no production playbook and a reviewer checklist confirms no guidance exists on how to craft persuasive misinformation (dual-use rule)",
+    "All examples are non-political or cross-spectrum-balanced; every source and example carries a verified open/PD/CC license with a complete provenance entry; lesson passes the neutrality lint and the license/provenance CI gate",
+    "The prebunking/inoculation pedagogical approach is grounded in the efficacy evidence cited in the framework (task 002)",
+    "Includes a scored activity aligned to the assessment rubric family (task 006)",
+    "Passes all CI gates: neutrality lint, license/provenance, citation-coverage, readability (target band), and accessibility",
+    "Neutrality-panel sign-off and domain-expert sign-off recorded in the reviewers ledger, including explicit confirmation that no dual-use production content is present"
+  ],
+  "resources": [
+    "PLAN.md",
+    "tasks/media-literacy-curriculum-framework-002.json",
+    "tasks/media-literacy-curriculum-sample-005.json",
+    "tasks/media-literacy-curriculum-assessment-006.json",
+    "CLAUDE.md"
+  ],
+  "output": "A complete, reviewed, pipeline-passing lesson on logical fallacies and persuasion techniques using a prebunking/inoculation approach (Markdown + YAML front matter), with a scored activity aligned to the assessment rubric, non-political/balanced examples with verified provenance, a reviewer-confirmed dual-use-safe framing, and recorded neutrality-panel and domain-expert sign-offs.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

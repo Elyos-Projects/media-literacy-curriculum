@@ -1,0 +1,37 @@
+{
+  "id": "media-literacy-curriculum-a11y-014",
+  "title": "Accessibility pass (WCAG 2.2 AA) + plain-language & dyslexia-friendly variants + multi-format export",
+  "project": "media-literacy-curriculum",
+  "type": "code",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["media-literacy", "education", "accessibility", "tooling"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "The target learners — secondary students, adult learners, ESOL/new-reader adults, older adults — are often exactly those excluded by inaccessible material. Accessibility is a first-class quality requirement gated in CI (task 004), but a dedicated accessibility pass is needed once the core M1 lessons are drafted to verify WCAG 2.2 AA compliance, produce plain-language and dyslexia-friendly variants, and confirm all three export formats (HTML/PDF/EPUB) are accessible. This task depends on the foundational lessons (007, 008, 009, 010, 011) being drafted.",
+  "objective": "Perform a full WCAG 2.2 AA accessibility review of the core lessons, produce plain-language and dyslexia-friendly variants at the target readability band, and verify that all three export formats (HTML, print-ready PDF, EPUB) are accessible. Fix any accessibility issues found. Ensure the CI accessibility gate passes for all lessons and variants. Obtain accessibility-reviewer sign-off.",
+  "acceptanceCriteria": [
+    "Core lessons (007, 008, 009, 010, 011) meet WCAG 2.2 AA: alt text present on all images, heading order correct, sufficient color contrast, no color-only meaning, keyboard navigability in HTML export",
+    "A plain-language variant of each core lesson exists and hits the target readability band (appropriate for adult learners with lower literacy); a dyslexia-friendly variant exists with appropriate typography settings",
+    "Multi-format export (HTML, print-ready PDF, EPUB) is verified accessible for all core lessons and variants",
+    "CI accessibility checks pass for all core lessons and variants in the merged PR",
+    "Accessibility-reviewer sign-off recorded in the reviewers ledger"
+  ],
+  "resources": [
+    "PLAN.md",
+    "tasks/media-literacy-curriculum-pipeline-004.json",
+    "tasks/media-literacy-curriculum-lesson-007.json",
+    "tasks/media-literacy-curriculum-lesson-008.json",
+    "tasks/media-literacy-curriculum-lesson-009.json",
+    "tasks/media-literacy-curriculum-lesson-010.json",
+    "tasks/media-literacy-curriculum-lesson-011.json",
+    "CLAUDE.md"
+  ],
+  "output": "A merged PR adding WCAG 2.2 AA-compliant plain-language and dyslexia-friendly variants of all core lessons, verified in all three export formats, with CI accessibility checks passing and accessibility-reviewer sign-off recorded.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "media-literacy-curriculum-lesson-010",
+  "title": "Lesson: image/video verification & AI-generated/synthetic-media awareness",
+  "project": "media-literacy-curriculum",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["media-literacy", "education", "misinformation", "synthetic-media", "verification"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "AI-generated and manipulated images and video are among the fastest-growing vectors of misinformation. This breadth-module lesson (M2) teaches reverse-image search, provenance and metadata inspection, and awareness of AI-generated/synthetic media at a recognition level — not how to create convincing fakes (dual-use rule). Image sourcing is particularly sensitive: examples must use PD/CC or synthetic images only and must not misuse identifiable people's likenesses. The lesson depends on the sample lesson (005) having proved the pipeline.",
+  "objective": "Write a complete, pipeline-passing lesson on image and video verification and awareness of AI-generated/synthetic media. Teach reverse-image search, metadata and provenance inspection, and recognition of synthetic-media tells at a recognition level. Use only public-domain, CC-licensed, or purpose-built synthetic images; do not use real people's likenesses to illustrate manipulation without PD/CC clearance; do not teach how to create convincing synthetic media (dual-use rule). Ground claims in the framework's evidence basis.",
+  "acceptanceCriteria": [
+    "Teaches reverse-image search, provenance/metadata inspection, and recognition of AI-generated/synthetic-media indicators at recognition level only — contains no guidance on how to create convincing synthetic or manipulated media (dual-use rule)",
+    "Uses only PD/CC-licensed or purpose-built synthetic images; no identifiable real person's likeness is used to illustrate manipulation without a verified PD/CC license and without implying the person did something they did not",
+    "All examples carry verified open/PD/CC licenses with complete provenance entries; lesson passes the license/provenance CI gate",
+    "Passes all CI gates: neutrality lint (with panel sign-off), license/provenance, citation-coverage, readability (target band), and accessibility",
+    "Neutrality-panel sign-off and domain-expert sign-off recorded in the reviewers ledger (holds in draft until secured)"
+  ],
+  "resources": [
+    "PLAN.md",
+    "tasks/media-literacy-curriculum-framework-002.json",
+    "tasks/media-literacy-curriculum-sample-005.json",
+    "CLAUDE.md"
+  ],
+  "output": "A complete, reviewed, pipeline-passing lesson on image/video verification and AI-generated/synthetic-media awareness (Markdown + YAML front matter), using only PD/CC or synthetic-image examples with verified provenance, dual-use-safe framing confirmed by the reviewer checklist, and recorded neutrality-panel and domain-expert sign-offs.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

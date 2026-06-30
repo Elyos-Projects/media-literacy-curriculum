@@ -1,0 +1,34 @@
+{
+  "id": "media-literacy-curriculum-lesson-008",
+  "title": "Lesson: evaluating sources & types of evidence",
+  "project": "media-literacy-curriculum",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["media-literacy", "education", "misinformation", "civic"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Once learners can investigate a source laterally, they need a framework for evaluating what they find: understanding the difference between primary sources, secondary sources, expert consensus, anecdote, and opinion. This second foundational lesson of the M1 core module builds on lesson 007 and the framework (002), teaches evidence types without ranking outlets, and must pass all CI gates. It holds in draft pending domain-expert and neutrality-panel sign-offs.",
+  "objective": "Write a complete, pipeline-passing lesson on evaluating sources and types of evidence: the distinctions between primary sources, secondary sources, expert consensus, anecdote, and opinion; how to read methodology and funding disclosures; and how to apply those distinctions without relying on outlet rankings or trust scores. All claims must be grounded in the framework's efficacy evidence; all examples non-political or cross-spectrum-balanced with verified open/PD/CC provenance.",
+  "acceptanceCriteria": [
+    "Teaches how to evaluate what a lateral-reading investigation turns up: primary vs secondary sources, expert consensus vs individual opinion vs anecdote, reading methodology and funding disclosures — without reference to outlet rankings, trust scores, or allow/block-lists",
+    "All examples are non-political or cross-spectrum-balanced; every source and example carries a verified open/PD/CC license with a complete provenance entry; lesson passes the neutrality lint and the license/provenance CI gate",
+    "Includes a scored activity aligned to the assessment rubric family (task 006)",
+    "Passes all CI gates: neutrality lint, license/provenance, citation-coverage, readability (target band), and accessibility",
+    "Neutrality-panel sign-off and domain-expert sign-off recorded in the reviewers ledger before the lesson is considered complete (holds in draft until secured)"
+  ],
+  "resources": [
+    "PLAN.md",
+    "tasks/media-literacy-curriculum-framework-002.json",
+    "tasks/media-literacy-curriculum-sample-005.json",
+    "tasks/media-literacy-curriculum-assessment-006.json",
+    "CLAUDE.md"
+  ],
+  "output": "A complete, reviewed, pipeline-passing lesson on evaluating sources and types of evidence (Markdown + YAML front matter), with a scored activity aligned to the assessment rubric, non-political/balanced examples with verified provenance, and recorded neutrality-panel and domain-expert sign-offs.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

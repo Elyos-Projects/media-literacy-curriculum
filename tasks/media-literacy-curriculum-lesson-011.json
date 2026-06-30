@@ -1,0 +1,33 @@
+{
+  "id": "media-literacy-curriculum-lesson-011",
+  "title": "Lesson: statistics & data literacy (misleading charts/numbers)",
+  "project": "media-literacy-curriculum",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["media-literacy", "education", "data-literacy", "statistics", "misinformation"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Statistical manipulation and misleading data visualizations are a major source of misinformation that transcends partisan lines — which makes this topic well-suited to non-partisan, non-political examples. This breadth-module lesson (M2) teaches learners to spot misleading charts, truncated axes, cherry-picked time windows, base-rate neglect, and similar techniques using non-political examples (e.g., marketing claims, health statistics, product comparisons). It depends on the sample lesson (005) having proved the pipeline.",
+  "objective": "Write a complete, pipeline-passing lesson on statistics and data literacy: how to recognize misleading charts, truncated axes, cherry-picked time windows, base-rate neglect, correlation/causation confusion, and sample-bias issues. Use non-political or cross-spectrum-balanced examples with verified open/PD/CC provenance. Ground claims in the framework's evidence basis. The lesson must pass all CI gates and carry neutrality-panel and domain-expert sign-offs.",
+  "acceptanceCriteria": [
+    "Covers at least four categories of statistical manipulation or misleading data presentation (e.g., truncated axes, cherry-picked time windows, base-rate neglect, correlation/causation confusion) with worked examples",
+    "All examples are non-political or cross-spectrum-balanced; every source and example carries a verified open/PD/CC license with a complete provenance entry; lesson passes the neutrality lint and the license/provenance CI gate",
+    "Includes a scored activity aligned to the assessment rubric family (task 006)",
+    "Passes all CI gates: neutrality lint, license/provenance, citation-coverage, readability (target band), and accessibility",
+    "Neutrality-panel sign-off and domain-expert sign-off recorded in the reviewers ledger (holds in draft until secured)"
+  ],
+  "resources": [
+    "PLAN.md",
+    "tasks/media-literacy-curriculum-framework-002.json",
+    "tasks/media-literacy-curriculum-sample-005.json",
+    "CLAUDE.md"
+  ],
+  "output": "A complete, reviewed, pipeline-passing lesson on statistics and data literacy (Markdown + YAML front matter), with non-political/balanced worked examples with verified provenance, a scored activity aligned to the assessment rubric, and recorded neutrality-panel and domain-expert sign-offs.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "media-literacy-curriculum-lesson-007",
+  "title": "Lesson: lateral reading & investigating the source",
+  "project": "media-literacy-curriculum",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["media-literacy", "education", "misinformation", "civic"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Lateral reading — leaving the page to ask the open web who is behind a source — is the core skill the curriculum teaches and is grounded in the efficacy evidence established in the framework (task 002). This is the first foundational lesson of the M1 core module and must follow the sample lesson (005) through every CI gate. It may remain in draft until the domain expert is secured. The lesson must demonstrate the redirect-to-method pattern and score activities using the same rubric family as the assessment instrument (006).",
+  "objective": "Write a complete, pipeline-passing lesson teaching lateral reading and the 'Investigate the Source' SIFT move: what lateral reading is, why leaving the page works better than evaluating on-page signals alone, how to do it step by step, and a scored activity where learners practice it. Ground every claim in the efficacy evidence from the framework; use only non-political or cross-spectrum-balanced examples with verified open/PD/CC provenance.",
+  "acceptanceCriteria": [
+    "Teaches leaving the page to ask the open web who is behind a source (lateral reading / SIFT 'Investigate the Source'); every pedagogical claim is grounded in the cited efficacy basis from task 002",
+    "All examples are non-political or cross-spectrum-balanced; every source and example carries a verified open/PD/CC license with a complete provenance entry; lesson passes the neutrality lint and the license/provenance CI gate",
+    "Includes a scored activity using the same rubric family as the assessment instrument (task 006), so pilot pre/post scores are comparable to the lesson activity",
+    "Passes all CI gates: neutrality lint (with neutrality-panel sign-off), license/provenance check, citation-coverage check, readability check (target band), and accessibility check",
+    "Neutrality-panel sign-off and domain-expert sign-off recorded in the reviewers ledger before the lesson is considered complete (holds in draft until secured)"
+  ],
+  "resources": [
+    "PLAN.md",
+    "tasks/media-literacy-curriculum-framework-002.json",
+    "tasks/media-literacy-curriculum-sample-005.json",
+    "tasks/media-literacy-curriculum-assessment-006.json",
+    "CLAUDE.md"
+  ],
+  "output": "A complete, reviewed, pipeline-passing lesson on lateral reading and source investigation (Markdown + YAML front matter), with a scored lateral-reading activity aligned to the assessment rubric, non-political/balanced examples with verified provenance, and recorded neutrality-panel and domain-expert sign-offs.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}
