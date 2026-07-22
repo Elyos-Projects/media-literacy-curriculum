@@ -12,10 +12,10 @@
   "tokenEstimate": "small",
   "status": "open",
   "context": "Some learners and educators may benefit from a verifiable completion credential tied to demonstrated skill (not just attendance). A micro-credential design can increase motivation and institutional adoption, but must be designed without collecting learner PII beyond what a partner's consent/IRB permits, and must not become a for-profit credential or lead-gen funnel. This is a low-risk backlog item for after pilot delivery, since it depends on the assessment instrument (006) having been validated.",
-  "objective": "Design the specification for an optional, outcome-based learner micro-credential or certificate of completion. The credential must be tied to demonstrated skill (score on the assessment instrument, task 006) rather than time-in-seat, must be issuable by the pilot partner using anonymous partner-held codes without Elyos holding any learner PII, and must not be a for-profit product or lead-gen funnel.",
+  "objective": "Design the specification for an optional, outcome-based learner micro-credential or certificate of completion. The credential must be tied to demonstrated skill (score on the assessment instrument, task 006) rather than time-in-seat, must be issuable by the pilot partner using anonymous partner-held codes without Hee-Lee Oss holding any learner PII, and must not be a for-profit product or lead-gen funnel.",
   "acceptanceCriteria": [
     "Credential is outcome-based: issued on demonstrated skill (meeting a threshold score on the assessment rubric), not just course completion or time-in-seat",
-    "Design requires no learner PII to be held by Elyos: the partner issues the credential using their own anonymous codes and consent/IRB-governed data",
+    "Design requires no learner PII to be held by Hee-Lee Oss: the partner issues the credential using their own anonymous codes and consent/IRB-governed data",
     "The credential design explicitly excludes for-profit monetization, lead-gen, or any tracking of learner beliefs, identity, or behavior",
     "Specification includes: issuance criteria, the skill threshold, the credential format (e.g. Open Badge or printable certificate), and the partner-issuance protocol",
     "Specification is reviewed and approved by the Maintainer; domain-expert input on the skill threshold recorded"

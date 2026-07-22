@@ -16,7 +16,7 @@
   "acceptanceCriteria": [
     "Assessment is task-based: learners perform lateral-reading and source-investigation tasks (e.g. investigate the source of a given claim using the open web) scored against an explicit rubric — not a multiple-choice definitions quiz",
     "Includes a delayed post-test item set (held-out items not used in the immediate post-test) to measure skill retention at 4–8 weeks after instruction",
-    "Collects no learner PII or political-belief data; any pre/post matching uses partner-held anonymous codes never transmitted to Elyos",
+    "Collects no learner PII or political-belief data; any pre/post matching uses partner-held anonymous codes never transmitted to Hee-Lee Oss",
     "Dry-run on fixtures or a small group demonstrates that the instrument can detect a meaningful difference in skill between a pre-instruction and post-instruction state (kill-gate: if it cannot, fix the instrument before scaling content)",
     "Domain-expert sign-off on the instrument's validity recorded in the reviewers ledger"
   ],

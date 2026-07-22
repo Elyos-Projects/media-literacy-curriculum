@@ -188,7 +188,7 @@ Awesome ([blog](https://blog.google/technology/families/be-internet-awesome-medi
 ## 5. Claude API leverage
 
 **Where Claude helps (build-time authoring aid; all output passes the same CI gates + human
-sign-off; kept behind a provider-neutral seam per Elyos core/adapter rule):**
+sign-off; kept behind a provider-neutral seam per Hee-Lee Oss core/adapter rule):**
 
 1. **Draft lesson scaffolds from the evidence base** — given a skill node (e.g., "Investigate the
    source") and its cited research, generate a first-draft lesson (objective, worked example,
@@ -284,7 +284,7 @@ sign-off; kept behind a provider-neutral seam per Elyos core/adapter rule):**
   rights, civics, financial literacy). This is the highest-leverage spin-off.
 - **An MCP server** exposing the engine's capabilities to any agent: `validate-lesson` (run the
   gates), `check-provenance/license`, `neutrality-triage` (advisory flags), `readability-score`,
-  `generate-assessment-items`, `localize-example`, and `export-format`. Lets other Elyos projects
+  `generate-assessment-items`, `localize-example`, and `export-format`. Lets other Hee-Lee Oss projects
   (and external educators' agents) author against the same quality bar without re-implementing it —
   and keeps Claude's role as build-time tool, not decider, behind a clean interface.
 - **An open, validated source-evaluation assessment** as a standalone instrument others cite/adopt.
@@ -297,7 +297,7 @@ sign-off; kept behind a provider-neutral seam per Elyos core/adapter rule):**
 1. **Primary learner band for v1?** Secondary vs. adult/ESOL drives reading level, examples, and the
    assessment — the plan leaves this open but the instrument can't be built audience-neutral.
 2. **CC-BY vs CC-BY-SA**, given some upstream inputs (SHEG NC/ND, UNESCO CC, SIFT) constrain mixing
-   per asset — needs a per-asset propagation policy and an Elyos governance decision.
+   per asset — needs a per-asset propagation policy and a Hee-Lee Oss governance decision.
 3. **Does v1 ship the legal carve-out at all**, and if so which jurisdiction first — default is
    descope-unless-attorney; confirm.
 4. **How is the neutrality panel's multi-perspectiveness certified** (not merely asserted), and who

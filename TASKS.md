@@ -15,9 +15,9 @@ requirement. This is a **MEDIUM risk-tier** project (civic accuracy + the neutra
 **descoped**. No pilot cohort, domain expert, neutrality panel, or attorney is yet secured, so
 delivery-dependent tasks carry `requestor: TO BE SECURED` and `verifiedNeed: false`.
 
-## How these tasks map to Elyos
+## How these tasks map to Hee-Lee Oss
 
-Each task below becomes an Elyos **Task JSON** validated against
+Each task below becomes a Hee-Lee Oss **Task JSON** validated against
 `packages/schema/src/schemas.ts`. Field mapping:
 
 - **id** — stable slug `media-literacy-curriculum-<area>-NNN`.
@@ -279,7 +279,7 @@ process.
 
 ## Generated task index
 
-The following `tasks/*.json` files were generated from this backlog on 2026-06-29 by the Elyos
+The following `tasks/*.json` files were generated from this backlog on 2026-06-29 by the Hee-Lee Oss
 task-decomposition agent. All 24 files are schema-valid (validated against `packages/schema`).
 Seed task (001) was pre-existing; tasks 002–024 were generated.
 
